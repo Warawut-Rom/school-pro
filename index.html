@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>School Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://unpkg.com/html5-qrcode"></script>
+
+<link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>โรงเรียนเพชรหนองขาม</h1>
+
+<h2>ระบบเช็คชื่อนักเรียน</h2>
+
+</header>
+
+<div class="dashboard">
+
+<div class="card present">
+<h3>มาเรียน</h3>
+<p id="presentCount">0</p>
+</div>
+
+<div class="card absent">
+<h3>ขาด</h3>
+<p>0</p>
+</div>
+
+<div class="card leave">
+<h3>ลา</h3>
+<p>0</p>
+</div>
+
+</div>
+
+<select id="activity">
+
+<option>การทำความสะอาดบริเวณ</option>
+
+<option>Body Scan</option>
+
+<option>จัดกาย จัดใจ</option>
+
+</select>
+
+<div id="reader"></div>
+
+<table>
+
+<thead>
+<tr>
+<th>รหัส</th>
+<th>ชื่อ</th>
+<th>สถานะ</th>
+</tr>
+</thead>
+
+<tbody id="studentTable"></tbody>
+
+</table>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
